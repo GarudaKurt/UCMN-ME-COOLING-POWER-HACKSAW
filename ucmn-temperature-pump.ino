@@ -29,7 +29,6 @@ const unsigned long pumpDuration = 4000;
 
 void setup() {
   Serial.begin(9600);
-  while (!Serial);
 
   if (!mlx.begin()) {
     Serial.println("Error connecting to MLX sensor. Check wiring.");
@@ -72,7 +71,7 @@ void loop() {
   }
 
   display.clearDisplay();
-  display.setTextSize(1);
+  display.setTextSize(1); 
   display.setCursor(0, 0);
   display.print("Temperature:");
 
